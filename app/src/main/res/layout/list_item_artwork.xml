@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content" android:orientation="vertical"
+    android:padding="4dp">
+
+    <!-- This ImageView has the ID your adapter is looking for -->
+    <ImageView
+        android:id="@+id/artwork_image"
+        android:layout_width="match_parent"
+        android:layout_height="180dp"
+        android:scaleType="centerCrop"
+        android:background="#e0e0e0" />
+
+    <!-- This TextView has the ID your adapter is looking for -->
+    <TextView
+        android:id="@+id/artwork_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="8dp"
+        android:text="Artwork Title"
+        android:maxLines="2"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:textColor="@android:color/black" />
+
+</LinearLayout>
