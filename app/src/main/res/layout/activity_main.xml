@@ -16,12 +16,6 @@
         android:orientation="vertical"
         android:visibility="visible">
 
-        <ImageView
-            android:layout_width="160dp"
-            android:layout_height="160dp"
-            android:src="@drawable/icon_account_circle"
-            android:layout_gravity="center_horizontal"/>
-
 
         <EditText
             android:id="@+id/username_input"
